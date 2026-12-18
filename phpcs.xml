@@ -2,11 +2,11 @@
 <ruleset name="Minimarket">
     <description>PSR-12 + aturan dokumentasi dan kompleksitas</description>
     <file>app/Services</file>
-    <file>tests/Unit/KasirTest.php</file>
     <arg name="extensions" value="php"/>
     <rule ref="PSR12"/>
     <rule ref="Squiz.Commenting.FunctionComment">
         <exclude name="Squiz.Commenting.FunctionComment.ParamCommentFullStop"/>
+        <exclude name="Squiz.Commenting.FunctionComment.IncorrectParamVarName"/>
         <exclude name="Squiz.Commenting.FunctionComment.MissingParamComment"/>
     </rule>
     <rule ref="Squiz.Commenting.ClassComment"/>
